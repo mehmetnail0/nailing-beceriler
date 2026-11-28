@@ -1,6 +1,12 @@
 # Nailing becerileri
 
-İçerik üreticileri, koçlar ve tek kişilik işler için Claude Code becerileri. Hepsi seni sorularla yürütür, sonunda elinde kullanılır bir dosya kalır. Hiçbiri senin yerine bir şey yollamaz ya da yayınlamaz.
+İçerik üreticileri, uzmanlar ve tek kişilik işler için 12 Claude Code becerisi.
+
+- **4 iş becerisi:** kime konuştuğunu, ne sattığını ve satış videonu kurar.
+- **8 video becerisi:** kendi klibini seçtiğin üslupla kurgular.
+- Seni sorularla yürütür, sonunda elinde kullanılır bir dosya kalır. Senin yerine hiçbir şey yollamaz ya da yayınlamaz.
+
+![Nailing becerileri afişi: dünyada çalışan yöntemlerden çıkan 12 beceri](gorseller/afis-uzman-playbook.svg)
 
 ![Kısa anlatım: videonu çek, beceriyi söyle, hazır reels al](gorseller/kisa-anlatim.svg)
 
@@ -55,7 +61,7 @@ Sonra `/mcp` ile giriş yap. Kütüphane araması, link ekleme ve tahtayı okuma
 
 ## Kaynaklar
 
-Her iş becerisinin klasöründe `kaynaklar.md` var; her video becerisinin `reference/kaynaklar.md` dosyası hangi yaratıcının hangi reellerinden (bağlantı, izlenme sayısı, okunma tarihi) neyin alındığını yazar. Başkasının videosu pakette yok, yalnız bağlantı ve bizim ölçtüğümüz sayılar var. Her iş becerisinin klasöründeki `kaynaklar.md`: okunan her video ve yazının linki, ondan ne alındığı. Çerçeveler kendi kelimelerimizle özetlendi, kitaplardan metin kopyalanmadı.
+Beceriler dünyada çalışan, tutan isimlerin teklif, görüşme, program ve kurgu yöntemlerinden yararlanır. Videolar izlendi ve ölçüldü; çerçeveler kendi kelimelerimizle özetlendi, metin kopyalanmadı. Her becerinin `kaynaklar.md` dosyası hangi videonun okunduğunu ve ondan ne alındığını yazar. Başkasının videosu pakette yok; yalnız bağlantı ve bizim ölçtüğümüz sayılar var.
 
 Video becerileri ses ve müzik dosyası taşımaz. Müziği ve efekti kendin seçersin (Pixabay lisanslı ya da Freesound CC0 olanlar uygun); kaynağını `kurgu-1/work/kaynak.json` içine yazdırırsın. Yazıların ekranda telefonun düğmelerine ve kenarlarına taşmadığını, kartın içine sığdığını kurgudan önce bir kontrol bakar ve düzeltir.
 

@@ -8,7 +8,7 @@
 <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2000;0.2250;0.3750;0.4000;1.0000" dur="20s" repeatCount="indefinite"/>
 <text x="60" y="95" font-size="22" fill="#7fd1a0" font-weight="700">2 / 5</text>
 <text x="60" y="190" font-size="54" fill="#f4f1ea" font-weight="700">Claude Code'a söyle</text>
-<text x="60" y="260" font-size="26" fill="#cfcabd">“Videomu SooWei gibi kurgula”</text></g>
+<text x="60" y="260" font-size="26" fill="#cfcabd">“Sinematik sade kurgu yap”</text></g>
 <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.4000;0.4250;0.5750;0.6000;1.0000" dur="20s" repeatCount="indefinite"/>
 <text x="60" y="95" font-size="22" fill="#7fd1a0" font-weight="700">3 / 5</text>
 <text x="60" y="190" font-size="54" fill="#f4f1ea" font-weight="700">Beceri çalışır</text>

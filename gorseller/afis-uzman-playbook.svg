@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Nailing becerileri: dünyada çalışan yöntemlerden çıkan playbook kiti. Videolar ölçüldü, beceriler hazırlandı, senin işinde çalışır.">
+<defs>
+<marker id="ok" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#7fd1a0"/></marker>
+<linearGradient id="gok" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd9e6"/><stop offset="1" stop-color="#f4e6c6"/></linearGradient>
+<linearGradient id="gnik" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a3a"/><stop offset="1" stop-color="#0b1119"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="1000" fill="#14201a"/>
+<rect x="0" y="0" width="1600" height="1000" fill="none" stroke="#2c4338" stroke-width="2"/>
+
+<g font-family="Georgia,'Times New Roman',serif">
+<text x="70" y="128" font-size="74" font-weight="700" fill="#f4f1ea">Uzmandan çıkan playbook kiti</text>
+<text x="72" y="182" font-size="28" fill="#cfcabd">12 Claude Code becerisi. Seni sorularla yürütür, sonunda elinde kullanılır bir dosya kalır.</text>
+</g>
+<g font-family="Menlo,Consolas,monospace">
+<rect x="1290" y="68" width="240" height="40" rx="20" fill="none" stroke="#7fd1a0" stroke-width="2"/>
+<text x="1410" y="95" font-size="19" fill="#7fd1a0" text-anchor="middle">nailing-beceriler</text>
+</g>
+
+<!-- A: çalışan yöntemler -->
+<rect x="60" y="240" width="500" height="300" rx="20" fill="#1b2c24" stroke="#2c4338" stroke-width="2"/>
+<text x="90" y="284" font-family="Inter,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#7fd1a0">ÇALIŞAN YÖNTEMLER</text>
+<g fill="#14201a" stroke="#7fd1a0" stroke-width="2">
+<circle cx="112" cy="340" r="22"/><circle cx="150" cy="340" r="22"/><circle cx="188" cy="340" r="22"/><circle cx="226" cy="340" r="22"/><circle cx="264" cy="340" r="22"/>
+</g>
+<text x="300" y="350" font-family="Georgia,'Times New Roman',serif" font-size="30" font-weight="700" fill="#7fd1a0">…</text>
+<g font-family="Georgia,'Times New Roman',serif">
+<text x="90" y="416" font-size="24" font-weight="700" fill="#f4f1ea">Dünyada çalışan, tutan</text>
+<text x="90" y="448" font-size="24" font-weight="700" fill="#f4f1ea">isimlerden yararlanıldı.</text>
+<text x="90" y="494" font-size="19" fill="#cfcabd">Teklif, görüşme, program</text>
+<text x="90" y="520" font-size="19" fill="#cfcabd">ve kurgu dili.</text>
+</g>
+
+<line x1="566" y1="390" x2="614" y2="390" stroke="#7fd1a0" stroke-width="4" marker-end="url(#ok)"/>
+
+<!-- B: hazırlandı -->
+<rect x="620" y="240" width="340" height="300" rx="20" fill="#1b2c24" stroke="#2c4338" stroke-width="2"/>
+<text x="650" y="284" font-family="Inter,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#7fd1a0">HAZIRLANDI</text>
+<g font-family="Georgia,'Times New Roman',serif" font-size="21" fill="#f4f1ea">
+<text x="650" y="328">Videolar izlendi, ölçüldü:</text>
+<text x="650" y="356" fill="#cfcabd">dakika, kare, ses.</text>
+<text x="650" y="404">Her beceride kaynaklar.md:</text>
+<text x="650" y="432" fill="#cfcabd">hangi video, ondan ne alındı.</text>
+<text x="650" y="480">Metin kopyalanmadı;</text>
+<text x="650" y="508" fill="#cfcabd">kendi kelimelerimizle özetlendi.</text>
+</g>
+
+<line x1="966" y1="390" x2="1014" y2="390" stroke="#7fd1a0" stroke-width="4" marker-end="url(#ok)"/>
+
+<!-- C: sende çalışır -->
+<rect x="1020" y="240" width="520" height="300" rx="20" fill="#1b2c24" stroke="#2c4338" stroke-width="2"/>
+<text x="1050" y="284" font-family="Inter,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#7fd1a0">SENDE ÇALIŞIR</text>
+<g font-family="Menlo,Consolas,monospace" font-size="18" fill="#f4f1ea">
+<rect x="1050" y="304" width="250" height="38" rx="10" fill="#14201a" stroke="#7fd1a0" stroke-width="1.5"/><text x="1175" y="329" text-anchor="middle">uzman-gorusmesi</text>
+<line x1="1175" y1="343" x2="1175" y2="359" stroke="#7fd1a0" stroke-width="3" marker-end="url(#ok)"/>
+<rect x="1050" y="362" width="250" height="38" rx="10" fill="#14201a" stroke="#7fd1a0" stroke-width="1.5"/><text x="1175" y="387" text-anchor="middle">icp-bulucu</text>
+<line x1="1175" y1="401" x2="1175" y2="417" stroke="#7fd1a0" stroke-width="3" marker-end="url(#ok)"/>
+<rect x="1050" y="420" width="250" height="38" rx="10" fill="#14201a" stroke="#7fd1a0" stroke-width="1.5"/><text x="1175" y="445" text-anchor="middle">teklif-kurucu</text>
+<line x1="1175" y1="459" x2="1175" y2="475" stroke="#7fd1a0" stroke-width="3" marker-end="url(#ok)"/>
+<rect x="1050" y="478" width="250" height="38" rx="10" fill="#14201a" stroke="#7fd1a0" stroke-width="1.5"/><text x="1175" y="503" text-anchor="middle">vsl-yazici</text>
+</g>
+<g font-family="Georgia,'Times New Roman',serif">
+<text x="1340" y="410" font-size="92" font-weight="700" fill="#e8c46a">8</text>
+<text x="1340" y="446" font-size="22" font-weight="700" fill="#f4f1ea">video becerisi</text>
+<text x="1340" y="478" font-size="17" fill="#cfcabd">klibini seçtiğin</text>
+<text x="1340" y="500" font-size="17" fill="#cfcabd">üslupla</text>
+<text x="1340" y="522" font-size="17" fill="#cfcabd">kurgular</text>
+</g>
+
+<!-- video becerilerinden üçü -->
+<text x="60" y="598" font-family="Inter,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#7fd1a0">VİDEO BECERİLERİNDEN ÜÇÜ</text>
+<line x1="60" y1="612" x2="1540" y2="612" stroke="#2c4338" stroke-width="2"/>
+
+<!-- video becerilerinden üç kart -->
+<g transform="translate(60,640)">
+<rect width="152" height="270" rx="14" fill="#0e1612" stroke="#2c4338" stroke-width="2"/>
+<text x="76" y="118" font-family="Georgia,'Times New Roman',serif" font-size="34" font-weight="700" fill="#e8c46a" text-anchor="middle" opacity="0.9">FİKİR</text>
+<circle cx="76" cy="160" r="26" fill="#cfcabd"/>
+<path d="M30 256 C30 206 56 192 76 192 C96 192 122 206 122 256 Z" fill="#7fd1a0" opacity="0.8"/>
+</g>
+<g transform="translate(235,640)">
+<text x="0" y="30" font-family="Georgia,'Times New Roman',serif" font-size="27" font-weight="700" fill="#f4f1ea">Kafa arkası yazı</text>
+<g font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#cfcabd">
+<text x="0" y="68">başının arkasından akan</text>
+<text x="0" y="94">büyük yazı ve grafik,</text>
+<text x="0" y="120">konuşman öne çıkar.</text>
+</g>
+<rect x="0" y="176" width="300" height="40" rx="10" fill="#1b2c24" stroke="#2c4338" stroke-width="1.5"/>
+<text x="150" y="202" font-family="Menlo,Consolas,monospace" font-size="14" fill="#f4f1ea" text-anchor="middle">“Kafa arkası yazılı kurgu yap”</text>
+</g>
+
+<g transform="translate(560,640)">
+<rect width="152" height="270" rx="14" fill="#1b2c24" stroke="#2c4338" stroke-width="2"/>
+<text x="76" y="92" font-family="Inter,'Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="800" fill="#f4f1ea" text-anchor="middle">3</text>
+<circle cx="30" cy="132" r="11" fill="#e8c46a"/><circle cx="122" cy="150" r="11" fill="#e8c46a"/>
+<circle cx="76" cy="172" r="24" fill="#cfcabd"/>
+<path d="M34 256 C34 214 56 200 76 200 C96 200 118 214 118 256 Z" fill="#2c4338"/>
+</g>
+<g transform="translate(735,640)">
+<text x="0" y="30" font-family="Georgia,'Times New Roman',serif" font-size="27" font-weight="700" fill="#f4f1ea">Konuşmacı yerleşim</text>
+<g font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#cfcabd">
+<text x="0" y="68">sen hep ekrandasın;</text>
+<text x="0" y="94">başının üstünde dev sayı,</text>
+<text x="0" y="120">numaralı rozet, sık kesim.</text>
+</g>
+<rect x="0" y="176" width="300" height="40" rx="10" fill="#1b2c24" stroke="#2c4338" stroke-width="1.5"/>
+<text x="150" y="202" font-family="Menlo,Consolas,monospace" font-size="14" fill="#f4f1ea" text-anchor="middle">“Konuşmacı yerleşim kurgusu yap”</text>
+</g>
+
+<g transform="translate(1060,640)">
+<rect width="152" height="270" rx="14" fill="url(#gnik)" stroke="#2c4338" stroke-width="2"/>
+<rect x="14" y="14" width="124" height="242" rx="8" fill="none" stroke="#f4f1ea" stroke-opacity="0.25" stroke-width="1.5"/>
+<circle cx="76" cy="130" r="30" fill="#cfcabd"/>
+<path d="M22 256 C22 200 52 170 76 170 C100 170 130 200 130 256 Z" fill="#3a4e66"/>
+<rect x="46" y="226" width="60" height="6" rx="3" fill="#f4f1ea" opacity="0.9"/>
+</g>
+<g transform="translate(1235,640)">
+<text x="0" y="30" font-family="Georgia,'Times New Roman',serif" font-size="27" font-weight="700" fill="#f4f1ea">Sinematik sade</text>
+<g font-family="Georgia,'Times New Roman',serif" font-size="18" fill="#cfcabd">
+<text x="0" y="68">sakin, sinematik anlatım;</text>
+<text x="0" y="94">yumuşak hareket,</text>
+<text x="0" y="120">az ve okunaklı yazı.</text>
+</g>
+<rect x="0" y="176" width="300" height="40" rx="10" fill="#1b2c24" stroke="#2c4338" stroke-width="1.5"/>
+<text x="150" y="202" font-family="Menlo,Consolas,monospace" font-size="14" fill="#f4f1ea" text-anchor="middle">“Sinematik sade kurgu yap”</text>
+</g>
+
+<g font-family="Menlo,Consolas,monospace" font-size="18">
+<text x="60" y="962" fill="#7fd1a0">git clone github.com/mehmetnail0/nailing-beceriler</text>
+</g>
+<text x="1540" y="962" font-family="Georgia,'Times New Roman',serif" font-size="20" fill="#cfcabd" text-anchor="end">Başkasının videosu pakette yok; yalnız bağlantı ve bizim ölçtüğümüz sayılar.</text>
+</svg>
