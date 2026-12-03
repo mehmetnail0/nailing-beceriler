@@ -29,5 +29,5 @@ Kaç kişiden kaçının bir sonraki adıma geçtiğini nasıl sayacaksın: [...
 - Adı sonucu söylüyor mu? “Rehber” değil, “İlk 3 müşteriye fiyat söyleme mesajı”.
 
 ## Mıknatıs sonrası
-- Teşekkür sayfasında ya da mesajında tek bir sonraki adım (VSL, başvuru formu, düşük fiyatlı giriş).
+- Teşekkür sayfasında ya da mesajında tek bir sonraki adım (profildeki Cal.com görüşme linki ya da düşük fiyatlı giriş; ayrı site yok).
 - 3-5 günlük kısa takip: bir hikâye, bir vaka, bir davet.

@@ -6,7 +6,7 @@ Bu örnek uydurma bir niş değil. Gerçek bir yüksek fiyatlı, birebir program
 
 Uzun taslak her şeyi anlatıyordu: kim olduğu, 3 adım, itirazlar, teklif, garanti, kıtlık. Çekmeden önce gözden geçirince üç sorun çıktı:
 
-1. **Sayfa videoyu izletmeliydi, satmamalıydı.** Video ile form arasında başka bölüm yoksa izleyen kaçacak yer bulamaz. Fiyat, program ve garanti görüşmede konuşulur; videoda yalnız “ne yaptım, kime uygun” kalır.
+1. **Video izletmeliydi, satmamalıydı.** Videodan sonra tek adım var: profildeki linkten saat seçmek. Arada başka adım yoksa izleyen kaçacak yer bulamaz. Fiyat, program ve garanti görüşmede konuşulur; videoda yalnız “ne yaptım, kime uygun” kalır.
 2. **Doğrulanamayan cümle çıkarıldı.** “Şu kadar takipçide kazanmaya başladım” gibi bir cümle, kanıtı olan profil verisi yanında zayıf kalıyordu. Kural: videodaki her rakamın bir ekran görüntüsü ya da profil verisi karşılığı olacak, yoksa cümle gider.
 3. **Kısa video daha çok kişiye ulaşır.** İzleyen saniye başına değer arar; süre hedefi değil, her cümlenin bir iş yapması önemli.
 
@@ -22,7 +22,7 @@ Uzun taslak her şeyi anlatıyordu: kim olduğu, 3 adım, itirazlar, teklif, gar
 | Teklif | 5:00-5:50 | Ne teslim edilir, ne sıklıkla görüşülür, program bitince ne sende kalır | Değer yığını; fiyat burada söylenmez |
 | Kim için değil | 5:50-6:10 | “Dropshipping ya da genel otomasyon istiyorsan, ya da satacak bir ürünün, hizmetin, bilgin yoksa uygun değil.” | Doğru kişiyi çeker, yanlışı baştan eler |
 | Garanti | 6:10-6:30 | Teslim garantisi: program ne sürede ne teslim ediyorsa, eksik kalırsa bitene kadar ücretsiz devam | Garanti, kişinin kontrolünde olan şeye bağlı |
-| Çağrı | 6:30-6:50 | “Bu dönem [N] kişiyle çalışıyorum. Altındaki formu doldur, uygunsak görüşelim, değilsek açıkça söylerim.” | Tek eylem, gerçek kıtlık |
+| Çağrı | 6:30-6:50 | “Bu dönem [N] kişiyle çalışıyorum. Profildeki linkten saatini seç, birkaç kısa soru var. Uygunsak görüşelim, değilsek açıkça söylerim.” | Tek eylem, gerçek kıtlık |
 
 Notlar:
 - Garantiyi “şu kadar satış görüşmesi gelir” diye yazmak cazip ama pazara bağlıdır, kontrolün dışındadır. Süreç ve teslim üzerinden ver.
@@ -36,25 +36,23 @@ Kural: yalnız yaptığın şeyi anlat. Fiyat, program ve garanti yok.
 2. **Ben ne yaptım (0:20-1:30).** Ekranda sayfadaki 4 kanıt sırayla: [en çok izlenen videon ve izlenme sayısı], [videodan gelen DM'ler: “ne yaptığını soruyorlar”], [ürünü kullananların kendiliğinden yazdığı mesajlar], [ödeme bildirimleri]. Hepsi gerçek ekran görüntüsü, isimler boyalı.
 3. **Neyi kurdum (1:30-2:30).** “Bu işin dört parçası var: kime ne sattığını net söylemek, profili vitrin gibi kurmak, düzenli içerik çıkarmak ve gelen DM'i görüşmeye taşımak. Önce kendi profilimde kurdum, şimdi başkalarıyla birlikte kuruyorum.”
 4. **Kime uygun (2:30-3:00).** “Satacak bir ürünün, hizmetin ya da bilgin varsa ve profilinden müşteri istiyorsan uygunsun. Profilin yoksa ve sıfırdan ürün arıyorsan değilsin.”
-5. **Çağrı (3:00-3:20).** “Altındaki kısa formu doldur. Uygunsak görüşelim, uygun değilsek açıkça söylerim.”
+5. **Çağrı (3:00-3:20).** “Profilimdeki linkten saatini seç, birkaç kısa soru var. Uygunsak görüşelim, uygun değilsek açıkça söylerim.”
 
-## Sayfa
+## Görüşme yolu
 
-Sıra: rozet, tek vurgulu başlık, bir satır, tek düğme, video, kanıt kartları, form. Ayrıntı: `referans/sayfa-yapisi.md`.
+Ayrı site ya da sayfa yok. Video profile sabitlenir; bio linki Cal.com randevu sayfasına gider, sorular orada. Ayrıntı: `referans/gorusme-yolu.md`.
 
-- Rozet: “Profilinden satış yapmak isteyen kişisel markalar için”
-- Başlık: “Profilin seni izleyenleri **satış görüşmesine** çevirsin.” (vurgu tek ifadede)
-- Alt satır: “Teklifini, vitrinini, içeriğini ve DM yolunu birlikte kuruyoruz.”
-- Düğme: “Birlikte kuralım”
+- Bio linki yazısı: “Ücretsiz görüşme al”
+- Sabit videonun kapak yazısı: “Profilin seni izleyenleri **satış görüşmesine** çevirsin.”
 
-Başlık alternatifleri (test edilecek ilk şey başlıktır):
+Kapak yazısı alternatifleri (test edilecek ilk şey kapaktır):
 1. Profilin seni izleyenleri satış görüşmesine çevirsin.
 2. İçerik çekiyorsun ama görüşme gelmiyorsa, sorun içerikte değil.
 3. [N] haftada profilinden satış görüşmesi alan sistemi birlikte kuralım.
 
 ## Çekim
 
-- Telefon yatay (sayfada 16:9 oynar), göz hizası, pencere ışığı önden, yaka mikrofonu varsa kullan.
+- Telefon dikey (profilde 9:16 oynar), göz hizası, pencere ışığı önden, yaka mikrofonu varsa kullan.
 - Tek çekim. Takılırsan durma, cümleyi baştan söyle, kurgu keser.
 - Altyazıyı göm; insanlar sessiz başlar. Uzun sürümde bölüm başlığı ekle, çünkü izleyen “bu bana mı” diye atlar.
 
@@ -64,4 +62,4 @@ Başlık alternatifleri (test edilecek ilk şey başlıktır):
 - Fiyatı videoya koymak zorunda değilsin; yüksek fiyatlı tekliflerde görüşmede konuşmak yaygındır.
 - “Kim için değil” bölümü satışı azaltmaz, görüşmeye gelen kişinin kalitesini artırır.
 - Rakam yazmadan önce kanıtının nerede durduğunu söyleyebilmelisin.
-- Videonun hemen altındaki tek eylem formdur; araya başka bölüm koyma.
+- Videodan sonraki tek eylem profildeki Cal.com linkidir; araya site ya da başka adım koyma.

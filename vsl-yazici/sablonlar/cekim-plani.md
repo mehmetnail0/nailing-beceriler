@@ -41,5 +41,5 @@ EKRANDA:
 
 - 3 alternatif açılış (`acilis-kancalari.md` tiplerinden farklı üçü).
 - 3 kapak/başlık yazısı (en fazla 6 kelime).
-- Video altı ya da sayfa için 2-3 cümlelik CTA metni.
+- Video açıklaması ve bio için 2-3 cümlelik CTA metni (profildeki Cal.com linkine).
 - Doldurulması gereken boşluklar: `[kanıt: ...]`, `[tarih: ...]` gibi işaretlerin listesi.

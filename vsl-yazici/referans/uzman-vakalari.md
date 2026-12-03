@@ -17,7 +17,7 @@ Not: kimse “VSL sütunları” diye numaralı bir liste vermiyor; yukarıdakil
 ## Süre ve kilit
 
 - Batu: 6-8 dakika, çok doymuş pazarda 3-4 dakika (Asdr6E8bYFQ 09:58, 10:44). Bizim görüşme öncesi video 3-5 dakika.
-- Batu: formu videonun arkasına kilitleme, beş dakika izletmeden gönderebilsinler (Asdr6E8bYFQ 13:51).
+- Batu (Cal.com yolunda: sorular randevu sayfasında, videoya kilitli değil): formu videonun arkasına kilitleme, beş dakika izletmeden gönderebilsinler (Asdr6E8bYFQ 13:51).
 - Batu: tek niş, tek hedef kişi, tek söz (Asdr6E8bYFQ 09:13).
 
 ## Eleme: videoda mı, formda mı, görüşmede mi

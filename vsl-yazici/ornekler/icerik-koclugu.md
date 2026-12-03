@@ -13,7 +13,7 @@ Uydurma bir niş ve uydurma bir koç. Rakamlar örnek içindir.
 7. **Hikâye:** Koç eskiden bir ajansta çalışıyordu; bir uzman müşterisi ajansın yazdığı metinleri okurken kameraya “bu ben değilim” dedi.
 8. **Kanıt:** 22 danışan, 9'u izinli vaka; bir diyetisyenin ilk ay 6 yeni danışanı.
 9. **Fiyat:** 45.000 TL (görüşmede söylenir). Koşullu garanti.
-10. **CTA:** Formu doldurup 30 dakikalık görüşme ayarlamak. Ayda 6 yeni danışan.
+10. **CTA:** Profildeki linkten Cal.com'da 30 dakikalık görüşme almak (sorular randevu sayfasında). Ayda 6 yeni danışan.
 11. **Çekim:** Kendisi konuşacak, stüdyo masası; slaytlar araya giriyor.
 
 ## Onay özeti
@@ -33,7 +33,7 @@ Başlık: Ödünç ses
 Süre: ~16 dk · Kelime: ~2.100
 Kime: Kamerada kendisi gibi olamayan uzmanlar
 Büyük fikir: İçerik fikri seanslarda zaten söylediğin cümlelerde
-CTA: Form + 30 dk görüşme
+CTA: Cal.com randevusu, 30 dk görüşme
 Çekim biçimi: Kameraya konuşma + slayt araları
 ```
 
@@ -150,12 +150,12 @@ SÖYLENEN:
 İki yolun var.
 Ya telefonu yine ters çevirirsin ve bilgin seanslarında kalır.
 Ya da bu hafta sesini geri almaya başlarsın.
-Aşağıdaki formu doldur. Altı kısa soru.
-Bir gün içinde sana yazıp otuz dakikalık görüşme saatini birlikte seçeriz.
-Ayda altı yeni uzmanla çalışabiliyorum. Bu ayın yerleri dolunca form bir sonraki aya açılıyor.
-Söz verdiğim soru listesi de formun hemen sonunda seni bekliyor.
+Profilimdeki linkten saatini seç. Altı kısa soru var.
+Cevaplarını okuyup görüşmeye hazırlıklı gelirim.
+Ayda altı yeni uzmanla çalışabiliyorum. Bu ayın yerleri dolunca takvim bir sonraki aya açılıyor.
+Söz verdiğim soru listesi de randevu onayında seni bekliyor.
 
-EKRANDA: Formu doldur · 30 dk görüşme
+EKRANDA: Profildeki link · 30 dk görüşme
 ÇEKİM: Yakın plan, telefonu masada düz çevirerek bitir.
 
 ---
@@ -168,7 +168,7 @@ EKRANDA: Formu doldur · 30 dk görüşme
 4. **Suç sende değil:** 2 cümle.
 5. **Çözümün adı:** Seans içeriği: yakala, çevir, çek.
 6. **Kanıt:** Tek vaka + izleyiciye çevirme.
-7. **CTA:** Form, 30 dk görüşme, ayda 6 yer.
+7. **CTA:** Cal.com randevusu, 30 dk görüşme, ayda 6 yer.
 
 ### Ek teslimler
 - Alternatif açılışlar: (alışılmışa karşı) “Sana trendleri takip et dediler. Bu yüzden donuyorsun.” / (nesne) Ters çevrili telefonu göstererek: “Bu telefon üç aydır masamda böyle duruyordu.” / (soru) “Seansta hiç donmuyorsun. Kamerada neden?”

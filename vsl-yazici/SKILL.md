@@ -1,6 +1,6 @@
 ---
 name: vsl-yazici
-description: Koç, eğitmen ya da içerik üreticisi için çekime hazır VSL (video satış mektubu) metni yazar. Birkaç kolay soru sorar, sonra kısa (2-5 dk) ve uzun (15-20 dk) metni çekim notları, ekran yazıları ve harekete geçirme çağrısıyla birlikte çıkarır. “VSL yaz”, “satış videosu metni”, “tanıtım videosu senaryosu”, “webinar metni”, “satış sayfası videosu” denince kullan.
+description: Koç, eğitmen ya da içerik üreticisi için çekime hazır VSL (video satış mektubu) metni yazar. Birkaç kolay soru sorar, sonra kısa (2-5 dk) ve uzun (15-20 dk) metni çekim notları, ekran yazıları ve harekete geçirme çağrısıyla birlikte çıkarır. “VSL yaz”, “satış videosu metni”, “tanıtım videosu senaryosu”, “webinar metni”, “görüşme öncesi video” denince kullan. Ayrı site ya da VSL sayfası kurdurmaz; görüşme yolu Cal.com randevu sayfasıdır.
 ---
 
 # VSL Yazıcı
@@ -30,7 +30,7 @@ Okuduğun referanslardan çıkardığın kalıpları (kanca tipi, hikâye uzunlu
 
 İki ayrı iş var; karıştırma, çünkü metin tamamen değişir:
 
-- **Görüşme öncesi VSL (3-5 dk).** Yüksek fiyatlı, birebir ya da grup teklifi. Amaç satmak değil, doğru kişinin formu doldurup görüşmeye gelmesi. Yalnız “ne yaptım, kime uygun, kim için değil” anlatılır; fiyat ve program görüşmede konuşulur. Örnek: `ornekler/profilden-gorusmeye.md`.
+- **Görüşme öncesi VSL (3-5 dk).** Yüksek fiyatlı, birebir ya da grup teklifi. Profile sabitlenir. Amaç satmak değil, doğru kişinin profildeki linkten Cal.com randevu sorularını cevaplayıp görüşmeye gelmesi. Yalnız “ne yaptım, kime uygun, kim için değil” anlatılır; fiyat ve program görüşmede konuşulur. Örnek: `ornekler/profilden-gorusmeye.md`.
 - **Satış VSL'i (15-20 dk).** Düşük ve orta fiyatlı ürün, kurs, topluluk. Teklif, değer yığını, garanti ve fiyat videonun içindedir.
 
 Kullanıcı hangisini istediğini söylemediyse ilk soru bu olsun: “İzleyen videodan sonra bir görüşmeye mi gelecek, yoksa doğrudan mı satın alacak?”
@@ -48,7 +48,7 @@ Kullanıcı hangisini istediğini söylemediyse ilk soru bu olsun: “İzleyen v
 3. **Metni yaz.** Önce kısa, sonra uzun sürüm. Biçim: `sablonlar/cekim-plani.md`.
 4. **Kontrol listesi** (aşağıda) ile metni kendin gözden geçir, sonra teslim et.
 5. Teslimden sonra tek soru: “Hangi bölüm sana yabancı geldi?” Oradan düzelt.
-6. Video bir sayfaya konacaksa (görüşme ya da satış sayfası) `referans/sayfa-yapisi.md` ile sayfanın sırasını ve başvuru formunun sorularını öner: rozet, tek vurgulu başlık, 1-2 adım gösterimi, video, form sonra takvim.
+6. Görüşme yolunu `referans/gorusme-yolu.md` ile öner: ayrı site ya da VSL sayfası yok. Profil → bio linki → Cal.com randevu sayfası (Calendly de olur, önerimiz Cal.com). Başvuru formu Cal.com'daki randevu sorularıdır: 6-7 zorunlu soru, WhatsApp zorunlu, gizli kaynak alanı. Soruları o dosyadaki pratiklerle kullanıcının diline göre yaz.
 
 ## Sorular (tek tek, sırayla)
 
@@ -63,7 +63,7 @@ Her soruyu sorarken altına bir örnek cevap ekle. Örnekler `sablonlar/soru-orn
 7. Bu işe nasıl başladın? En zor anın neydi, neyi fark ettin?
 8. Elinde hangi kanıt var: rakam, ekran görüntüsü, yorum, önce-sonra? (Yoksa yok de; uydurmayacağız.)
 9. Fiyat ne, ödeme nasıl? Garanti ya da iade var mı?
-10. Video izlendikten sonra izleyici tam olarak neye basacak? (Form, WhatsApp, ödeme sayfası, görüşme takvimi)
+10. Video izlendikten sonra izleyici tam olarak neye basacak? (Görüşmeyse: profildeki linkten Cal.com randevusu. Doğrudan satışsa: ödeme linki ya da WhatsApp)
 11. Kameraya sen mi konuşacaksın, yoksa ekran yazısı ve dış ses mi? Ne kadar süre çekebilirsin?
 
 Kullanıcı `icp-bulucu` ya da `teklif-kurucu` çıktısı verdiyse oradaki cevapları kullan, aynı soruyu tekrar sorma.
@@ -89,7 +89,7 @@ Her bölüm için tablo ya da blok:
 - **Ekranda yazı** (en fazla 6-7 kelime)
 - **Çekim notu** (çekim ölçeği, yer, B-roll, jest)
 
-Kısa sürüm 300-700 kelime, uzun sürüm 2000-2800 kelime civarı (Türkçe konuşma hızıyla dakikada ~130 kelime). Sonunda: önerilen 3 başlık/kapak yazısı, 3 alternatif açılış, sayfa altı için CTA metni.
+Kısa sürüm 300-700 kelime, uzun sürüm 2000-2800 kelime civarı (Türkçe konuşma hızıyla dakikada ~130 kelime). Sonunda: önerilen 3 başlık/kapak yazısı, 3 alternatif açılış, video açıklaması ve bio için CTA metni.
 
 ## Sohbet penceresinde (dosya ve MCP yok)
 
@@ -122,7 +122,7 @@ Bu beceri claude.ai gibi bir sohbet penceresinde, GitHub bağlantısından okunu
 
 - `referans/cerceveler.md`: Benson, Brunson, Hormozi, Georgi, AIDA/PAS ve bunların VSL'de nereye oturduğu.
 - `referans/uzman-vakalari.md`: Haynes, Batu, SooWei, Nik, Fazio ve Hormozi VSL'i nasıl sıralıyor, nerede eliyor, fiyatı söylüyor mu (kaynaklı, kendi beyanları); kullanıcı “kimi elerim”, “fiyat videoda mı”, “kaç dakika”, “itirazlar nereden” derse aç.
-- `referans/sayfa-yapisi.md`: videonun durduğu görüşme sayfası; sıra, 1-2 adım gösterimi, zenginleştirilmiş form soruları, görünüm.
+- `referans/gorusme-yolu.md`: profilden Cal.com'a görüşme yolu; kurulum, soru pratikleri, örnek soru seti, randevudan sonrası.
 - `sablonlar/kisa-vsl.md`, `sablonlar/uzun-vsl.md`: doldurulabilir iskeletler.
 - `sablonlar/acilis-kancalari.md`: açılış tipleri.
 - `sablonlar/kapanis-ve-cta.md`: kapanış tipleri, garanti cümleleri, CTA.

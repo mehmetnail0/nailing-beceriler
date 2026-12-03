@@ -10,7 +10,7 @@
 
 | Bonus adı | Çözdüğü itiraz / engel | Biçim | Gerekçeli değer | Ne zaman söylenir |
 |---|---|---|---|---|
-| [...] | “[...]” | [şablon / kayıt / birebir / araç] | [ör. ayrı satılsa 1.500 TL] | [satış sayfasında / görüşmede itiraz gelirse / satın alımdan sonra sürpriz] |
+| [...] | “[...]” | [şablon / kayıt / birebir / araç] | [ör. ayrı satılsa 1.500 TL] | [videoda / görüşmede itiraz gelirse / satın alımdan sonra sürpriz] |
 
 ## Örnek bonus tipleri
 

@@ -1,6 +1,6 @@
 # Kısa VSL iskeleti (2-5 dakika, ~300-650 kelime)
 
-Satış sayfasının en üstü, reklamdan gelen soğuk izleyici, ya da “önce bunu izle” videosu için. Köşeli parantezleri doldur; sıra kullanıcının referanslarına göre değişebilir.
+Profile sabit video, reklamdan gelen soğuk izleyici, ya da “önce bunu izle” videosu için. Köşeli parantezleri doldur; sıra kullanıcının referanslarına göre değişebilir.
 
 Süreler 4 dakikalık sürüm için yaklaşık değerdir.
 
@@ -57,9 +57,9 @@ Süreler 4 dakikalık sürüm için yaklaşık değerdir.
 **Çekim:** Ekran görüntüleri tam ekran, 2-3 saniye.
 
 ### 8. CTA (3:30-4:00)
-- “Daha fazlasını görmek istiyorsan [tam olarak ne yapacak: aşağıdaki butona bas / formu doldur].”
+- “Daha fazlasını görmek istiyorsan [tam olarak ne yapacak: profildeki linkten saatini seç / ödeme linkine bas].”
 - “[Gerçek sebep: bu ayki kontenjan, grup başlangıç tarihi, ilk gruba özel fiyat].”
-- “Orada seni [ne bekliyor: kısa sayfa, 15 dk görüşme, ödeme sayfası].”
+- “Orada seni [ne bekliyor: birkaç kısa soru ve 30 dk görüşme, ya da ödeme].”
 
 **Ekranda:** [buton yazısıyla aynı kelimeler]
 **Çekim:** Yakın plan, net, gülümseyerek bitir. Son karede buton yönünü gösteren ekran yazısı.
@@ -67,6 +67,6 @@ Süreler 4 dakikalık sürüm için yaklaşık değerdir.
 ---
 
 ## Kısa sürüm için notlar
-- Fiyatı kısa videoda söylemek zorunlu değil. Altında satış sayfası varsa fiyat orada.
+- Fiyatı kısa videoda söylemek zorunlu değil. Görüşmeli teklifte fiyat görüşmede konuşulur.
 - Hikâye bölümü bir dakikayı geçmesin.
 - 60-90 saniyelik reklam için 1, 4, 6 ve 8. bölümleri kullan (PAS iskeleti).

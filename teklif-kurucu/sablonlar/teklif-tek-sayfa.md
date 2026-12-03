@@ -1,6 +1,6 @@
 # Teklif tek sayfası (boş şablon)
 
-Bir teklifin her şeyi tek sayfada. VSL, satış sayfası ve satış görüşmesi bu sayfadan beslenir.
+Bir teklifin her şeyi tek sayfada. Profildeki video, Cal.com randevu soruları ve satış görüşmesi bu sayfadan beslenir.
 
 ```
 # [Teklifin adı (MAGIC: kime + sonuç + süre + kap kelimesi)]

@@ -17,7 +17,7 @@
 | `icp-bulucu` | Kolay sorularla kime konuştuğunu çıkarır: derdi kendi kelimeleriyle, istediği, itirazları, nerede takıldığı. | “ICP’mi bul” |
 | `uzman-gorusmesi` | Bir uzmanla (mentör, koç, usta) 45-60 dakikalık ilk görüşmeyi yürütür: kime, hangi sonuç, ne sürede, neden o. Canlı sorar ya da kağıt kalemle doldurulur; çıktı `gorusme-notlari.md`. | “Uzman görüşmesi yap” |
 | `teklif-kurucu` | Nişine göre hangi paketi satabileceğini söyler, teklif merdivenini kurar: ücretsiz mıknatıs, düşük fiyat, topluluk, grup, birebir yüksek fiyat. Şablonlarıyla. | “Teklifimi kur” |
-| `vsl-yazici` | Birkaç soruyla çekime hazır satış videosu metni yazar: kısa ve uzun hali, çekim notu, ekran yazısı, çağrı. | “VSL yaz” |
+| `vsl-yazici` | Birkaç soruyla çekime hazır satış videosu metni yazar: kısa ve uzun hali, çekim notu, ekran yazısı, çağrı. Ayrı site ya da VSL sayfası yok: görüşme yolu profil → Cal.com randevu sayfası, başvuru soruları orada. | “VSL yaz” |
 | `video-sinematik-sade` | Kendi dikey konuşma klibini sakin, sinematik bir reele çevirir. | “Sinematik sade kurgu yap” |
 | `video-kafa-arkasi-yazi` | Kafanın arkasından akan büyük yazı ve grafikle konuşma reeli. | “Kafa arkası yazılı kurgu yap” |
 | `video-soowei-gibi` | “SooWei gibi”: sakin, otantik anlatım; küçük harfli altyazı, ara görüntülerle gidiş geliş. | “Videomu SooWei gibi kurgula” |

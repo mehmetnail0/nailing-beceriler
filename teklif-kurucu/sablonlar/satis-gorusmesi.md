@@ -3,7 +3,7 @@
 Bu akış bizim sentezimizdir: kaynaklardaki “bonusu indirim yerine kullan”, “engeli bul, o engeli çöz” ve “açık CTA” fikirleri üstüne kurulu. Amaç ikna değil, uygun olup olmadığını birlikte görmek. Uygun değilse söyle.
 
 ## 0. Görüşmeden önce
-- Başvuru formu cevaplarını oku. Kişinin kendi kelimelerini not al.
+- Cal.com randevu sorularının cevaplarını oku. Kişinin kendi kelimelerini not al.
 - Teklif tek sayfası önünde açık olsun.
 
 ## 1. Açılış (2-3 dk)

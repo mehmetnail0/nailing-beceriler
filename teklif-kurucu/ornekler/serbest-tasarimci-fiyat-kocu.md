@@ -74,7 +74,7 @@ KANIT
 - [kanıt: 9 birebir danışanın izinli sonuçları]
 
 CTA
-- “Aşağıdaki formu doldur, 2 kısa soru. Uygunsan ödeme linki WhatsApp'tan gelir. 20 kişi dolunca kayıt kapanır.”
+- “Profilimdeki linkten kaydını aç, 2 kısa soru. Uygunsan ödeme linki WhatsApp'tan gelir. 20 kişi dolunca kayıt kapanır.”
 ```
 
 ## Merdiven önerisi
@@ -96,4 +96,4 @@ CTA
 - Gereken akış (tahmini): 20 kamp kaydı için ~60-80 form, bunun için ~600-800 hesaplayıcı kullanımı. Bu oranlar ilk kampta ölçülüp güncellenir.
 
 ## Sıradaki adım
-Bu teklif tek sayfası `vsl-yazici`'ya girdi olur: kısa VSL hesaplayıcının teşekkür sayfasına, uzun VSL form sayfasına.
+Bu teklif tek sayfası `vsl-yazici`'ya girdi olur: kısa video profile sabitlenir, kayıt soruları Cal.com'da (`vsl-yazici/referans/gorusme-yolu.md`). Ayrı site ya da form sayfası kurulmaz.

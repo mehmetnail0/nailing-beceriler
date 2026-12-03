@@ -24,7 +24,7 @@ Benson VSL'i, satış mektubunun tek cümlelik slaytlara bölünmüş ve seslend
 - Büyük yalan: Sektörün yaydığı yanlış inanç, onu yayan bir düşman (kişi değil, alışkanlık ya da sistem).
 - Suç sende değil: Ama artık bildiğin için sorumluluk sende.
 - Çözümün adı, kim olduğun, kısa bir “kim için, neyi, neye gerek kalmadan” cümlesi, “şu durumda bile işe yarar” cümlesi.
-- Kısa yorumlar, kısa CTA. Kısa videonun altına uzun bir satış sayfası koymak işe yarar.
+- Kısa yorumlar, kısa CTA. Doğrudan satışta kısa videonun ardından ödeme linki; görüşmeli teklifte profildeki Cal.com linki.
 
 **Benson'ın küçük ama işe yarayan notları:**
 - Açık döngü: “Buna birazdan geleceğim” diyerek izleyiciyi tut.
@@ -70,7 +70,7 @@ Benson VSL'i, satış mektubunun tek cümlelik slaytlara bölünmüş ve seslend
 | Durum | Önerilen iskelet |
 |---|---|
 | 60-90 sn reklam ya da reels | PAS ya da AIDA |
-| 2-5 dk, satış sayfasının üstü | Benson kısa akışı |
+| 2-5 dk, profile sabit video | Benson kısa akışı |
 | 15-20 dk, düşük ya da orta fiyat, doğrudan satış | Benson dokuz parça + Georgi mekanizması |
 | 15-20 dk, yüksek fiyat, sonunda görüşme | Brunson akışı (üç yanlış inanç), CTA görüşme |
 | Canlı ya da kayıtlı webinar (45-90 dk) | Brunson mükemmel webinar |
